@@ -21,7 +21,7 @@ L'obiettivo è comprendere gli effetti di un attacco DoS sulla disponibilità di
 - **Attacker machine:** Kali Linux
 - **Target machine:** Metasploitable 2
 - **Environment:** Virtual machines
-- **Network:** Isolated virtual network (indirizzi pubblicati sanitizzati)
+- **Network:** Isolated virtual network
 - **Lab type:** Denial of Service (DoS)
 
 ## Metodologia
@@ -45,10 +45,6 @@ Il laboratorio è stato organizzato nelle seguenti fasi:
 - Report completo del laboratorio in formato PDF
 - Script contenente i comandi utilizzati e i rispettivi output lato attaccante
 - Script contenente i comandi utilizzati e i rispettivi output lato vittima
-
-**NB:** lo script lato vittima è stato registrato in un secondo momento. Di conseguenza, alcuni dati possono differire leggermente da quelli riportati nel report. Gli indirizzi IP pubblicati nei transcript sono indirizzi di laboratorio sostitutivi e possono differire da quelli citati in versioni precedenti della documentazione.
-
-Fatta eccezione per piccole incongruenze come quella descritta, la documentazione dell'attacco è corretta.
 
 ## Risultati e osservazioni
 
